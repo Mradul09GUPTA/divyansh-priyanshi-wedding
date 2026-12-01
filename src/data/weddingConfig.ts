@@ -39,7 +39,7 @@ export const weddingConfig = {
    * e.g. './audio/wedding.mp3'). Leave empty to use the built-in soft instrumental
    * that is generated in the browser. Playback always waits for the visitor to press play.
    */
-  musicSrc: `${import.meta.env.BASE_URL}audio/ranjha.mp3`,
+  musicSrc: `${import.meta.env.BASE_URL}audio/Navrai Maajhi English Vinglish.mp3`,
 
   whatsappMessage: `You're invited!
 
